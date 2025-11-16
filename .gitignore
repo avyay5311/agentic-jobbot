@@ -1,0 +1,26 @@
+# Python envs
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Local secrets
+.env
+backend/.env
+secrets.json
+credentials.json
+
+# Resume storage
+storage/
+backend/storage/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
